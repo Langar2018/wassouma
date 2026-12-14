@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Creative Mind</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <h1>Creative Mind</h1>
+  <p>نادي الإبداع والمعرفة</p>
+</header>
+
+<main>
+
+  <section class="card" id="login">
+    <h2>تسجيل الدخول</h2>
+    <p>مرحبًا بك في موقع نادي Creative Mind!</p>
+
+    <input type="text" id="username" placeholder="اسم المستخدم">
+    <input type="password" id="password" placeholder="كلمة المرور">
+
+    <button onclick="login()">دخول</button>
+  </section>
+
+  <div id="website">
+
+    <section class="card">
+      <h2>مرحبًا بكم في نادي Creative Mind 🌿</h2>
+      <p>
+        نهتم بالمعرفة والإبداع والتعريف بشجرة الزيتون
+        التونسية وأهميتها.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>شجرة الزيتون التونسية</h2>
+      <p>
+        شجرة الزيتون من أهم الأشجار في تونس،
+        وهي رمز للأصالة والعطاء.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>إضافة مهمة جديدة 📚</h2>
+
+      <input type="text" id="taskName" placeholder="عنوان المهمة">
+      <input type="file" id="taskFile">
+
+      <button onclick="addTask()">إضافة المهمة</button>
+
+      <h3>المهام المضافة:</h3>
+      <div id="taskList"></div>
+    </section>
+
+    <button onclick="logout()">تسجيل الخروج</button>
+
+  </div>
+
+</main>
+
+<footer>
+  Creative Mind © 2026
+</footer>
+
+</body>
+</html>
